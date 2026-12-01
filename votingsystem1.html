@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>voting system</title>
+    <link rel="stylesheet" href="stylesvotingsystem1.css">
+</head>
+<body>
+    <h1>Voting System</h1>
+
+    <section>
+        <h2>Add Option</h2>
+        <input type="text" id="optionInput" placeholder="Enter option">
+        <button id="addOptionButton">Add Option</button>
+        <p id="addDisplay"></p>
+    </section>
+
+    <section>
+        <h2>vote</h2>
+        <select id="optionSelect">
+            <option value="">Select an option</option>
+        </select>
+        <input type="text" id="voteID" placeholder="enter your voter id">
+        <button id="voteButton">Vote</button>
+        <p id="voteDisplay"></p>
+    </section>
+
+    <section>
+        <h2>Results</h2>
+        <pre id="resultsList"></pre>
+    </section>
+
+    <script src="scriptvotingsystem1.js"></script>
+</body>
+</html>

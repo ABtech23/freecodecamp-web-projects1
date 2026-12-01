@@ -1,0 +1,122 @@
+:root {
+    --dark-blue: #0a0a23;
+    --white: #ffffff;
+    --light-grey: #d0d0d5;
+    --dark-grey: #3b3b4f;
+    --border-grey: #d0d0d5;
+    --color1: #1b1b32;
+    --button-blue: #318CE7;
+    --button-hover: #1D70C9;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--dark-blue);
+    color: var(--white);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    margin-bottom: 35px;
+}
+
+h1,h2 {
+    text-align: center;
+}
+
+
+section {
+    background-color: var(--dark-grey);
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 12px;
+    padding-top: 5px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid var(--light-grey);
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--button-blue);
+    color: var(--white);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: var(--button-hover);
+}
+
+pre {
+    white-space: pre-wrap;
+    line-height: 1.8;
+}
+
+#addDisplay,
+#voteDisplay {
+    font-size: 14px;
+    color: var(--light-grey);
+    min-height: 20px;
+    margin-top: 12px;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 2px solid var(--button-blue);
+    outline-offset: 3px;
+}
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+    h1 {
+        font-size: 26px;
+        margin-bottom: 25px;
+    }
+    h2 {
+        font-size: 20px;
+    }
+    section {
+        width: 100%;
+        max-width: 100%;
+        padding: 15px;
+        margin: 15px auto;
+    }
+    input,
+    select,
+    button {
+        font-size: 14px;
+        padding: 12px;
+    }
+    button {
+        margin-top: 8px;
+    }
+    pre {
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+    #addDisplay,
+    #voteDisplay {
+        font-size: 13px;
+    }
+}
